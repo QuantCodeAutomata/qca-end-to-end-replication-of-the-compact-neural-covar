@@ -1,0 +1,30 @@
+# Core scientific stack
+numpy>=1.26
+pandas>=2.2
+scipy>=1.14
+
+# Deep learning
+torch>=2.2
+
+# Portfolio optimization
+cvxpy>=1.5
+skfolio>=0.1
+pyportfolioopt>=1.5.5
+
+# Machine learning / covariance
+scikit-learn>=1.5
+
+# Quantitative / statistical tools
+arch>=7.0
+quantstats>=0.0.62
+statsmodels>=0.14
+
+# Visualization
+matplotlib>=3.9
+seaborn>=0.13
+
+# Market data
+massive
+
+# Misc
+pytest>=8.0

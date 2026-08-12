@@ -1,0 +1,6 @@
+method,vol_3,sharpe_3,mdd_3,mcs_pval,in_superior_set
+nn,0.0792,1.5608,-0.0882,1.0,True
+ew,0.1468,0.9577,-0.1421,1.0,True
+hrp,0.1231,0.7416,-0.1839,1.0,True
+erc,0.1294,-0.1735,-0.3077,1.0,True
+mle_gmv,0.1393,-0.0432,-0.3777,1.0,True

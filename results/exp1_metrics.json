@@ -1,0 +1,11 @@
+{
+  "n_params": 2175,
+  "param_count_verified": true,
+  "synthetic_data_shape": [
+    800,
+    50
+  ],
+  "ew_ann_vol": 0.11488492695110139,
+  "ew_ann_return": -0.06432859298093845,
+  "ew_sharpe": -0.5599393644417663
+}

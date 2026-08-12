@@ -1,0 +1,20 @@
+{
+  "superior_set": [
+    "nn",
+    "ew",
+    "hrp",
+    "erc",
+    "mle_gmv"
+  ],
+  "p_values": {
+    "nn": 1.0,
+    "ew": 1.0,
+    "hrp": 1.0,
+    "erc": 1.0,
+    "mle_gmv": 1.0
+  },
+  "n_bootstraps": 1000,
+  "alpha": 0.05,
+  "ewma_lambda": 0.94,
+  "loss_type": "negative_ewma_standardized_return"
+}
